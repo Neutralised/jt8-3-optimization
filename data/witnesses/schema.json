@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jt8-3.local/schemas/witness.schema.json",
+  "title": "JT8-3 Perfect Clear Witness Record",
+  "description": "Schema for a verified Arknights JT8-3 0-leak clear using 1 to 12 six-star operators.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "operators",
+    "stage",
+    "perfect_clear",
+    "potential_requirement",
+    "rng_level",
+    "video_url",
+    "submitted_by",
+    "verified_by",
+    "verified_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^W-[0-9]{4,}$",
+      "description": "Unique witness identifier, e.g. W-0001."
+    },
+    "operators": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Chinese operator names from the canonical 6-star roster U."
+    },
+    "stage": {
+      "type": "string",
+      "const": "JT8-3"
+    },
+    "perfect_clear": {
+      "type": "boolean",
+      "const": true
+    },
+    "potential_requirement": {
+      "type": "string",
+      "enum": ["P1", "P2", "P3", "P4", "P5", "P6"]
+    },
+    "module_requirement": {
+      "type": "string",
+      "description": "Optional summary of required operator modules and levels."
+    },
+    "rng_level": {
+      "type": "string",
+      "enum": ["deterministic", "low", "high"]
+    },
+    "clear_time_seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "video_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "submitted_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_by": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "verified_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

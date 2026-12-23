@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jt8-3-research"
+version = "0.1.0"
+description = "Collaborative research project on Arknights JT8-3 arbitrary 12 six-star perfect clear conjecture"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+solver = [
+    "ortools>=9.10",
+    "python-sat>=1.8",
+]
+analysis = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "jsonschema>=4.22",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
