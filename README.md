@@ -1,27 +1,61 @@
-# JT8-3 任选 12 六星干员完美通关研究
+# JT8-3 任选 12 名六星干员完美通关研究课题
 
-本项目旨在系统性研究《明日方舟》社区经典难题：**是否存在一个任选 12 名六星干员的配队，无法在不扣除目标生命值的情况下通关主线关卡 JT8-3？**
+> **核心问题**：在《明日方舟》当前版本（$|U| = 142$ 名常规六星干员）中，是否存在一个任选 12 名六星干员的配队，无法在不扣除目标生命值的情况下通关主线关卡 **JT8-3（昂首，足践烈焰）**？
 
-## 目录结构
+本项目旨在将社区长期争论的该议题转化为一个**公理清晰、证据可复现、工具链可迭代的长期协作研究课题**，通过**超图独立集覆盖（Witness-Guided CEGAR）**与**关卡瓶颈松弛上界**实现双向逼近。
 
-- `arknights_operator_parameter_en.csv` / `archive.zip`：原始工作区文件（经审计仅含 40 条 1–4 星干员记录，不含六星干员）。
-- `data/raw/`：从 PRTS Wiki 抓取的原始 HTML 页面快照（`干员一览`、`干员上线时间一览`）。
-- `data/operators_6star.csv` & `data/operators_6star.json`：按国服实装时间升序排列的全量 **142 名** 常规可编队六星干员数据集。
-- `data/arknights_6star.db`：带多字段索引的 SQLite 数据库（支持按职业、分支、实装顺序、限定状态、部署位置等查询）。
-- `data/priority_operators_pruned.csv`：按群友四条论点剪枝后得到的 **41 名** 优先检验干员名单。
-- `data/pruning_summary.json`：各阶段剪枝组合数与理论验证耗时下界统计。
-- `scripts/fetch_prts_operators.py`：从 PRTS Wiki 拉取全量干员与实装时间页面。
-- `scripts/build_dataset.py`：解析原始 HTML 并构建 CSV、JSON 与 SQLite 数据库。
-- `scripts/query_db.py`：SQLite 数据库命令行查询工具。
-- `scripts/prune_and_estimate.py`：应用剪枝规则并计算配队数量与耗时下界。
-- `docs/problem_analysis_and_subtheorems.md`：逼近路径、计算工具规划与 7 个待解决子定理。
+---
 
-## 快速查询示例
+## 文档导航
+
+| 文档 | 内容摘要 |
+| :--- | :--- |
+| [01_problem_definition.md](file:///d:/neuTra1/jt8-3/docs/01_problem_definition.md) | 形式化符号定义、核心命题与基准公理（A1–A4：版本锚点、1潜/满潜、模组、RNG 口径） |
+| [02_research_roadmap.md](file:///d:/neuTra1/jt8-3/docs/02_research_roadmap.md) | 双向收敛框架、L1–L4 四层计算工具架构与分阶段里程碑 |
+| [03_subtheorems.md](file:///d:/neuTra1/jt8-3/docs/03_subtheorems.md) | 7 项待解决子定理（T1–T7）注册表与证明/证伪路线 |
+| [04_witness_protocol.md](file:///d:/neuTra1/jt8-3/docs/04_witness_protocol.md) | 少人通关证据（Witness）与候选反例的提交、格式与同行复核协议 |
+| [05_dataset_and_pruning.md](file:///d:/neuTra1/jt8-3/docs/05_dataset_and_pruning.md) | 原始 CSV 审计、142 六星数据构建与群友四条论点剪枝/耗时下界基准 |
+| [CONTRIBUTING.md](file:///d:/neuTra1/jt8-3/CONTRIBUTING.md) | 分支策略、Conventional Commits 规范与协作流程 |
+| [CHANGELOG.md](file:///d:/neuTra1/jt8-3/CHANGELOG.md) | 研究里程碑与工程变更日志 |
+
+---
+
+## 项目目录结构
+
+```text
+jt8-3/
+├── docs/                 # 课题规范、路线图、子定理注册表与基准报告
+├── data/
+│   ├── raw/              # [ignored] PRTS Wiki 原始网页快照（运行脚本获取）
+│   ├── processed/        # [ignored] 自动生成的 CSV/JSON/SQLite 数据库与剪枝报告
+│   └── witnesses/        # [tracked] 经审核的少人完美通关证据（JSON + Schema）
+├── scripts/              # L1 数据拉取、建库、查询与剪枝测算脚本
+├── src/jt8_3/            # 核心研究代码包（L2 求解器 / L3 松弛模型 / L4 仿真器）
+├── tests/                # 自动化格式与逻辑校验测试
+├── pyproject.toml        # Python 工程与工具规范配置
+├── CONTRIBUTING.md       # 协作指南
+└── CHANGELOG.md          # 变更日志
+```
+
+---
+
+## 快速开始（本地复现 L1 数据与剪枝基准）
+
+> 环境要求：Python 3.11+（L1 数据构建与查询仅依赖 Python 标准库，零第三方依赖）。
 
 ```powershell
-# 查询前 60 名实装的狙击干员
+# 1. 拉取 PRTS Wiki 原始页面至 data/raw/
+python scripts/fetch_prts_operators.py
+
+# 2. 解析并构建按实装时间排序的 142 六星数据集与 SQLite 数据库至 data/processed/
+python scripts/build_dataset.py
+
+# 3. 执行群友四条论点剪枝与组合耗时下界测算
+python scripts/prune_and_estimate.py
+
+# 4. 使用 CLI 查询数据库（示例：前 60 名实装中的狙击干员）
 python scripts/query_db.py --max-rank 60 --profession 狙击
 
-# 执行自定义 SQL 查询各职业在前 60 名中的数量
-python scripts/query_db.py --sql "SELECT profession, COUNT(*) AS cnt FROM operators_6star WHERE release_rank <= 60 GROUP BY profession ORDER BY cnt DESC"
+# 5. 运行单元测试（校验 Witness Schema 等）
+python -m unittest discover -s tests -v
 ```
