@@ -1,0 +1,41 @@
+name, rarity, gender, brith, faction, class_n_branch, time_cn, limited, hp, atk, def, res, redepl_time, dpc, block, attack_interval
+Lancet-2, 1, female, May 12, Rhodes Island, Medic/Medic, 2019.4.30, no, 435, 70, 27, 0, 200s, 3, 1, 2.85s
+Castle-3, 1, male, Dec 10, Rhodes Island, Guard/Dreadnought, 2019.4.30, no, 1191, 353, 90, 0, 200s, 3, 1, 1.5s
+Yato, 2, female, May 14, Rhodes Island O.D.A.4, Vanguard/Pioneer, 2019.4.30, no, 1030, 232, 192, 0, 70s, 7, 2, 1.05s
+Noir Corne, 2, male, Aug 30, Rhodes Island O.D.A.4, Defender/Protector, 2019.4.30, no, 1670, 240, 315, 0, 70s, 14, 3, 1.2s
+Rangers, 2, male, Jul 22, Rhodes Island O.D.A.4, Sniper/Marksman, 2019.4.30, no, 780, 269, 66, 0, 70s, 7, 1, 1.0s
+Durin, 2, female, Dec 15, Rhodes Island O.D.A.4, Caster/Core, 2019.4.30, no, 952, 340, 62, 10, 70s, 12, 1, 1.6s
+12F, 2, male, Mar 3, Rhodes Island, Caster/Splash, 2019.4.30, no, 1461, 432, 50, 10, 70s, 24, 1, 2.9s
+Fang, 3, female, Dec 2, Rhoeds Island O.P.D.A.1, Vanguard/Pioneer, 2019.4.30, no, 1325, 325, 260, 0, 70s, 11, 2, 1.05s
+Vanilla, 3, female, Feb 16, Blacksteel, Vanguard/Pioneer, 2019.4.30, no, 1270, 355, 240, 0, 70s, 11, 2, 1.05s
+Plume, 3, female, Oct 28, Laterano, Vanguard/Pioneer, 2019.4.30, no, 1226, 445, 279, 0, 70s, 10, 1, 1.0s
+Melantha, 3, female, Mar 19, Rhodes Island O.P.D.A.4, Guard/Dreadnought, 2019.4.30, no, 2745, 738, 155, 0, 70s, 15, 1, 1.5s
+Cardigan, 3, female, Aug 2, Rhodes Island O.P.D.A.4, Defender/Protector, 2019.4.30, no, 2130, 305, 475, 0, 70s, 18, 3, 1.2s
+Beagle, 3, female, Mar 2, Rhodes Island O.P.D.A.1, Defender/Protector, 2019.4.30, no, 2035, 295, 490, 0, 70s, 18, 3, 1.2s
+Kroos, 3, female, Nov 22, Rhodes Island O.P.D.A.1, Sniper/Marksman, 2019.4.30, no, 1060, 375, 126, 0, 70s, 11, 1, 1.0s
+Adnachiel, 3, male, May 30, Rhodes Island O.P.D.A.4, Sniper/Marksman, 2019.4.30, no, 1080, 365,134, 0, 70s, 11, 1, 1.0s
+Lava, 3, female, Jun 22, Rhodes Island O.P.D.A.1, Caster/Splash, 2019.4.30, no, 1141, 582, 95, 15, 70s, 30, 1, 2.9s
+Hibiscus, 3, female, Jun 21, Rhodes Island O.P.D.A.1, Medic/Medic, 2019.4.30, no, 1220, 354, 110, 0, 70s, 17, 1, 2.85s
+Ansel, 3, male, Jan 31, Rhodes Island O.P.D.A.4, Medic/Medic, 2019.4.30, no, 1135, 362, 109, 0, 70s, 17, 1, 2.85s
+Steward, 3, male, Dec 24, Rhodes Island O.P.D.A.4, Caster/Core, 2019.4.30, no, 1100, 470, 90, 15, 70s, 18, 1, 1.6s
+Orchid, 3, female, Jan 15, Rhodes Island O.P.D.A.6, Supporter/Decel Binder, 2019.4.30, no, 935, 378, 83, 15, 70s, 12, 1, 1.9s
+Haze, 4, female, Jan 2, Victoria, Caster/Core, 2019.4.30, no, 1420, 583, 110, 20, 70s, 19, 1, 1.6s
+Gitano, 4, female, Jan 15, Sami, Caster/Splash, 2019.4.30, no, 1598, 715, 118, 20, 70s, 32, 1, 2.9s
+Jessica, 4, female, Mar 3, Blacksteel, Sniper/Marksman, 2019.4.30, no, 1320, 475, 154, 0, 70s, 12, 1, 1.0s
+Meteor, 4, female, May 1, Kaimierz, Sniper/Marksman, 2019.4.30, no, 1370, 465, 165, 0, 70s, 12, 1, 1.0s
+Shirayuki, 4, female, Jul 20, Higashi, Sniper/Artilleryman, 2019.4.30, no, 1630, 797, 100, 0, 70s, 27, 1, 2.8s
+Courier, 4, male, Mar 5, Karlan Trade, Vanguard/Pioneer, 2019.4.30, no, 1985, 435, 322, 0, 70s, 12, 2, 1.05s
+Scavenger, 4, female, Aug 22, S.W.E.E.P., Vanguard/Pioneer, 2019.4.30, no, 1835, 470, 310, 0, 70s, 12, 2, 1.05s
+Vigna, 4, female, Dec 12, Columbia, Vanguard/Charger, 2019.4.30, no, 1845, 558, 351, 0, 70s, 11, 1, 1.0s
+Dobermann, 4, female, May 27, Rhodes Island, Guard/Instructor, 2019.4.30, no, 2024, 602, 382, 0, 70s, 15, 2, 1.0s
+Matoimaru, 4, female, Jan 3, Higashi, Guard/Dreadnought, 2019.4.30, no, 3640, 916, 156, 0, 70s, 17, 1, 1.5s
+Frostleaf, 4, female, May 1, Rhodes Island, Guard/Lord, 2019.4.30, no, 2260, 660, 323, 10, 70s, 18, 2, 1.3s
+Estelle, 4, female, Feb 14, Sargon, Guard/Centurion, 2019.4.30, no, 2500, 690, 315, 0, 70s, 22, 3, 1.2s
+Mousse, 4, female, Aug 19, Victoria, Guard/Arts Fighter, 2019.4.30, no, 2345, 644, 357, 15, 70s, 20, 1, 1.25s
+Gravel, 4, female, Jan 20, Kazimierz, Specialist/Executor, 2019.4.30, no, 1420, 452, 335, 0, 18s, 8, 1, 0.93s
+Rope, 4, female, Apr 4, Lungmen, Specialist/Hookmaster, 2019.4.30, no, 1720, 728, 325, 0, 70s, 12, 2, 1.8s
+Myrrh, 4, female, May 5, Rhodes Island, Medic/Medic, 2019.4.30, no, 1420, 465, 131, 0, 70s, 18, 1, 2.85s
+Gavial, 4, female, May 1, Rhodes Island, Medic/Medic, 2019.4.30, no, 1580, 450, 152, 0, 70s, 18, 1, 2.85s
+Perfumer, 4, female, Jan 30, Rhodes Island, Medic/Multi-target, 2019.4.30, no, 1560, 320, 145, 0, 70s, 16, 1, 2.85s
+Matterhorn, 4, female, May 19, Karlan Trade, Defender/Protector, 2019.4.30, no, 3235, 375, 670, 5, 70s, 21, 3, 1.2s
+Cuora, 4, female, Undisclosed, Columbia, Defender/Protector, 2019.4.30, no, 3105, 365, 690, 0, 70s, 21, 3, 1.2s
