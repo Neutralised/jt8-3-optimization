@@ -1,3 +1,101 @@
+# =============================================================================
+# JT8-3 Collaborative Research Project - .gitignore
+# =============================================================================
+
+# --- Generated & Raw Data Artifacts (reproducible via scripts/) ---
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# --- Databases & Local Storage ---
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+docker-data/
+pgdata/
+
+# --- Solver, Simulator, & Experiment Outputs ---
+outputs/
+runs/
+experiments/
+checkpoints/
+logs/
+*.log
+*.lp
+*.mps
+*.cnf
+*.dimacs
+*.prof
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.tmp
+*.bak
+
+# --- Media / Gameplay Recordings (link externally in witnesses instead) ---
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.flv
+*.webm
+*.wav
+*.mp3
+
+# --- Python ---
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 .venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Environment & Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS Artifacts ---
+.DS_Store
+Thumbs.db
+desktop.ini

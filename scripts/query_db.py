@@ -6,7 +6,7 @@ import argparse
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).resolve().parent.parent / "data" / "arknights_6star.db"
+DB_PATH = Path(__file__).resolve().parent.parent / "data" / "processed" / "arknights_6star.db"
 
 
 def main() -> None:

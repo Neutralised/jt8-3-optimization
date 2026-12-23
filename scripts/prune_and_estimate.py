@@ -10,8 +10,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DB_PATH = ROOT / "data" / "arknights_6star.db"
-OUT_DIR = ROOT / "data"
+DB_PATH = ROOT / "data" / "processed" / "arknights_6star.db"
+OUT_DIR = ROOT / "data" / "processed"
 
 SQUAD_SIZE = 12
 FASTEST_CLEAR_SECONDS = 160  # ~2:40 from speedrun.com

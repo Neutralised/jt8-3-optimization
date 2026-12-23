@@ -13,7 +13,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
-DATA_DIR = ROOT / "data"
+DATA_DIR = ROOT / "data" / "processed"
 
 
 def parse_e2_int(raw: str | None) -> int | None:
