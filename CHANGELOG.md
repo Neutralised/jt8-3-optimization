@@ -4,9 +4,14 @@
 
 ## [Unreleased]
 
+### 2026-12-24 研究方向调整
+- 将跨关卡离线回放、自动攻略与配队判定分阶段验收，保留 JT8-3 作为综合案例。
+- 新增[资料清单](docs/06_resources.md)，记录两关数据、模拟器、许可线索及复现实验。
+- 区分实机证据、离线结论与未知结果，补充组合搜索和单调性审计条件。修正固定 160 秒估算的含义。
+
 ### Added
 - 建立长期协作研究文档体系：`docs/01_problem_definition.md` 至 `docs/05_dataset_and_pruning.md`。
-- 新增协作规范 [CONTRIBUTING.md](file:///d:/neuTra1/jt8-3/CONTRIBUTING.md)、项目配置 [pyproject.toml](file:///d:/neuTra1/jt8-3/pyproject.toml) 与 `src/jt8_3/` 核心包骨架。
+- 新增协作规范 [CONTRIBUTING.md](CONTRIBUTING.md)、项目配置 [pyproject.toml](pyproject.toml) 与 `src/jt8_3/` 核心包骨架。
 - 新增 `data/witnesses/schema.json` 少人通关证据规范与自动化单元测试 `tests/test_witness_schema.py`。
 
 ### Changed

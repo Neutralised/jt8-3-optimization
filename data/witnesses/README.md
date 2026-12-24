@@ -5,5 +5,5 @@
 ## 文件命名与规范
 
 - 每个通关证据保存为独立 JSON 文件：`w_0001.json`、`w_0002.json` …
-- 详细字段定义与复核流程请参阅 [04_witness_protocol.md](file:///d:/neuTra1/jt8-3/docs/04_witness_protocol.md) 与 [schema.json](file:///d:/neuTra1/jt8-3/data/witnesses/schema.json)。
-- 提交前务必运行 `python -m unittest discover -s tests -v` 校验所有记录格式与干员名称合法性。
+- 详细字段定义与复核流程请参阅 [04_witness_protocol.md](../../docs/04_witness_protocol.md) 与 [schema.json](./schema.json)。
+- 提交前务必运行 `python -m unittest discover -s tests -v` 检查基础字段。本地数据库存在时才校验干员名称。离线模拟结果和待核查线索请与正式记录分开。
