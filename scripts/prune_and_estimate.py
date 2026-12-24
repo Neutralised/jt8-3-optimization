@@ -14,7 +14,7 @@ DB_PATH = ROOT / "data" / "processed" / "arknights_6star.db"
 OUT_DIR = ROOT / "data" / "processed"
 
 SQUAD_SIZE = 12
-FASTEST_CLEAR_SECONDS = 160  # ~2:40 from speedrun.com
+FASTEST_CLEAR_SECONDS = 160  # Fixed duration assumption for a manual run, not a solver bound.
 SECONDS_PER_YEAR = 365.2425 * 24 * 3600
 
 
@@ -93,7 +93,7 @@ def main() -> None:
     ]
 
     summary_rows = []
-    print("=== 剪枝阶段与组合数/验证耗时下界 (按单局 160s = 2:40 计算) ===")
+    print("=== 剪枝阶段与组合数/验证耗时估算 (按单局 160s = 2:40 计算) ===")
     for label, pool_n, combos in stages:
         dur = format_duration(combos * FASTEST_CLEAR_SECONDS)
         # Also compute time if 10,000 parallel verifiers run 24/7
@@ -112,7 +112,7 @@ def main() -> None:
         print(
             f"- {label}\n"
             f"  干员池: {pool_n} 人 | 配队数: {combos:,} | "
-            f"单机串行下界: {dur['human_readable']} | 万机并行下界: {dur_10k['human_readable']}"
+            f"单机串行估算: {dur['human_readable']} | 万机并行估算: {dur_10k['human_readable']}"
         )
 
     print("\n=== 前 60 名六星职业分布 ===")
